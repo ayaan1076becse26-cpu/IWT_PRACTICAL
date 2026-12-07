@@ -2,39 +2,44 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Ayaan - Personal Profile</title>
+<title>Department of CSE</title>
+<style>
+body { font-family: Arial, sans-serif; margin: 0; }
+header, footer { background: #1a237e; color: #fff; text-align: center; padding: 14px; }
+nav { background: #263238; padding: 10px; text-align: center; }
+nav a { color: #fff; margin: 0 14px; text-decoration: none; }
+.wrap { display: flex; gap: 20px; padding: 20px; }
+section { flex: 3; } aside { flex: 1; background: #e8eaf6; padding: 12px; }
+article { border-left: 4px solid #1a237e; padding-left: 12px; margin-bottom: 14px; }
+</style>
 </head>
 <body>
-<!-- Heading section -->
-<h1>Ayaan</h1>
-<h2>First-Year B.E. (CSE) Student</h2>
-<hr>
-<!-- About me -->
-<h3>About Me</h3>
-<p>
-I am a <strong>first-year Computer Science Engineering</strong> student at
-<em>Chitkara University, Punjab</em>. I enjoy <u>web design</u>, exploring
-<mark>Artificial Intelligence</mark> and solving coding puzzles.
-</p>
-<p>
-<b>Bold text</b>, <i>italic text</i>, <small>small text</small>, H<sub>2</sub>O and
-x<sup>2</sup> show some basic text formatting in HTML5.
-</p>
-<!-- Skills -->
-<h3>Skills &amp; Interests</h3>
-<p>
-Coding (HTML, CSS, JavaScript)<br>
-UI sketching and graphic design<br>
-Reading tech blogs and playing chess
-</p>
-<h4>Education</h4>
-<p>B.E. (CSE), Chitkara University, Punjab - 2026 to present</p>
-<!-- Hyperlinks -->
-<h4>Useful Links</h4>
-<p>
-<a href="https://www.chitkara.edu.in" target="_blank">Chitkara University</a> |
-<a href="mailto:ayaan.cse@example.com">Email Me</a> |
-<a href="#top">Back to top</a>
-</p>
+<header>
+<h1>Department of Computer Science and Engineering</h1>
+<p>Chitkara University School of Engineering and Technology</p>
+</header>
+<nav>
+<a href="#about">About</a> <a href="#programs">Programs</a>
+<a href="#news">News</a> <a href="#contact">Contact</a>
+</nav>
+<div class="wrap">
+<section id="about">
+<h2>About the Department</h2>
+<article id="programs">
+<h3>B.E. (CSE)</h3>
+<p>A four-year programme covering programming, web technologies, data
+structures, databases and artificial intelligence.</p>
+</article>
+<article id="news">
+<h3>Latest News</h3>
+<p>First-year students of the 2026 batch are building their first websites in IWT labs.</p>
+</article>
+</section>
+<aside>
+<h3>Quick Links</h3>
+<ul><li>Time Table</li><li>Syllabus</li><li>Notices</li></ul>
+</aside>
+</div>
+<footer id="contact">&copy; 2026 Department of CSE, Chitkara University, Punjab</footer>
 </body>
 </html>
